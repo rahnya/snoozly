@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Snoozly",
+    "slug": "snoozly",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "snoozly",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#1F3E5C",
+      "resizeMode": "contain"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "fr.snoozly.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#1F3E5C"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "fr.snoozly.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
